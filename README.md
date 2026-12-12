@@ -1,4 +1,4 @@
-# AtliQ Hardwares: P&L Analysis Dashboard
+# AtliQ Hardwares: P&L Analysis 
 
 A Profit & Loss analysis of **AtliQ Hardwares** for fiscal years 2019 to 2021, built in **Microsoft Excel** using PivotTables, filters and conditional formatting. The project turns raw sales and cost data into 11 business reports that cover profitability, market performance, customers and products.
 
